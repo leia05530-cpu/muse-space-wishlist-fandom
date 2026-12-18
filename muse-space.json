@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "愿望清单与推活应援",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "愿望清单",
+    "应援",
+    "手帐"
+  ],
+  "summary": "想做的 100 件事加推活应援手帐与打卡",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

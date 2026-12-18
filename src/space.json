@@ -1,0 +1,8 @@
+{
+  "description": "100件事愿望清单、追星应援活动周边记录。",
+  "entry": "client/dist/index.html",
+  "name": "愿望清单与推活应援",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wishlist-fandom"
+}
